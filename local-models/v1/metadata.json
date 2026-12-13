@@ -1,0 +1,6 @@
+{
+  "version": "v1",
+  "accuracy": 1.0,
+  "n_estimators": 100,
+  "trained_at": "2026-12-13T20:24:45.384940+00:00"
+}

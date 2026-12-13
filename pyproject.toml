@@ -7,7 +7,10 @@ authors = [
     { name = "since-ufa", email = "muranaufa@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "joblib>=1.6.0",
+    "scikit-learn>=1.10.0",
+]
 
 [project.scripts]
 sample9 = "sample9:main"
@@ -15,3 +18,9 @@ sample9 = "sample9:main"
 [build-system]
 requires = ["uv_build>=0.13.15,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+server = [
+    "fastapi>=0.168.0",
+    "uvicorn[standard]>=0.56.0",
+]
